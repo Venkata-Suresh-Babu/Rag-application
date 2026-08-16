@@ -1,4 +1,4 @@
-# Contextiq-Rag-application
+# Rag-application
 Simple AI-driven RAG application for reading, summarizing, and querying uploaded documents.
 
 Its a Retrieval-Augmented Generation (RAG) application that enables users to upload documents and interact with them using natural language. The application extracts text from multiple file formats, converts the content into vector embeddings, stores them in a FAISS vector database, and uses Google's Gemini model to generate context-aware answers based on the uploaded documents.
