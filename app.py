@@ -11,11 +11,11 @@ from langchain_google_genai import GoogleGenerativeAI
 from langchain_classic.chains.question_answering import load_qa_chain
 
 st.set_page_config(
-    page_title= "ContextIQ application",
+    page_title= "Basic RAG Application",
     layout= "wide"
 )
 
-st.title("ContextIQ Application")
+st.title("Basic RAG Application")
 
 load_dotenv()
 api_key = os.getenv("GOOGLE_API_KEY")
